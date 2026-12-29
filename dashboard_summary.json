@@ -1,0 +1,7 @@
+{
+    "total_customers": 200000,
+    "total_features": 200,
+    "target_0": 179902,
+    "target_1": 20098,
+    "sample_customers": 10000
+}
