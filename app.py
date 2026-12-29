@@ -1,4 +1,3 @@
-```python
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -794,4 +793,3 @@ st.caption(
     "Customer Transaction Prediction | Banking Analytics Dashboard | "
     "Gaussian Naive Bayes Machine Learning Model"
 )
-```
